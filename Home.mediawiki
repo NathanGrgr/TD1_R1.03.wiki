@@ -13,3 +13,7 @@
 |status=approved
 |statuslinh=
 }}
+
+
+== Rendering ==
+* [[File:Amenity university.svg]]
