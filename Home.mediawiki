@@ -2,23 +2,7 @@ wiki.openstreetmap.org
 
 Wolcome
 
-{{ValueDescription
-|value=Lethal Company
-|image=League of Legends 2019 vector.svg
-|description=Jeu horreur multijoueur sortie en 2024
-|group=gaming
-|combination=
-
-- {{Key|name}}
-- {{Key|operator}}
-- {{Key|addr}}
-- {{Key|contact|subkey=*}
-|
-|seeAlso={{Key|campus}}
-|status=approved
-|statuslinh=
-}}
 
 == Rendering ==
 
-- [[File:Amenity university.svg]]
+[[A player using a walkie-talkie in a forest.|left|250px]]
