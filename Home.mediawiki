@@ -1,3 +1,8 @@
+Wolcome
+
+
+
+
 {{ValueDescription
 |value=Lethal Company
 |image=League of Legends 2019 vector.svg
@@ -13,7 +18,7 @@
 |status=approved
 |statuslinh=
 }}
-fdsfsdfsfds
+
 
 == Rendering ==
 * [[File:Amenity university.svg]]
