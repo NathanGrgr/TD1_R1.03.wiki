@@ -1,1 +1,1 @@
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/NathanGrgr/TD1_R1.03/blob/main/Lethal_Company.webp|alt=octocat]]
