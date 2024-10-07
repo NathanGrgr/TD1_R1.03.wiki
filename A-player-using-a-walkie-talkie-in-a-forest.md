@@ -1,1 +1,1 @@
-[[A player using a walkie-talkie in a forest.|250px]]
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
