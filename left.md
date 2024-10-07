@@ -1,1 +1,0 @@
-![A player using a walkie-talkie in a forest.](https://en.wikipedia.org/wiki/Lethal_Company#/media/File:Lethal_Company_gameplay_screenshot.png)
