@@ -1,1 +1,1 @@
-d
+[[File:Lethal Company gameplay screenshot.png|thumb|A player using a walkie-talkie in a forest.|250px]]
