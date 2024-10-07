@@ -1,4 +1,4 @@
 {{ValueDescription
 |value=GTA SanAndreas
-|image=Grand_Theft_Auto_San_Andreas_logo.svg.png
+|image=https://commons.wikimedia.org/w/index.php?title=File:Grand_Theft_Auto_San_Andreas_logo.svg&lang=fr&uselang=frg
 }}
