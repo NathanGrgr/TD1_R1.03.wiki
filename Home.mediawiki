@@ -1,102 +1,24 @@
+wiki.openstreetmap.org
+
+Wolcome
+
 {{ValueDescription
-|key=amenity
-|value=university
-|image=File:Dscf1076 600.jpg
-|description=An educational institution designed for instruction, examination, or both, of students in many branches of advanced learning.
-|group=education
-|osmcarto-rendering-node=File:Rendering-amenity-university.png
-|osmcarto-rendering-node-size=125px
-|osmcarto-rendering-area=File:Rendering-area-amenity-school.png
-|osmcarto-rendering-area-size=125px
-|onNode=yes
-|onWay=no
-|onArea=yes
-|onRelation=yes
+|value=Lethal Company
+|image=League of Legends 2019 vector.svg
+|description=Jeu horreur multijoueur sortie en 2024
+|group=gaming
 |combination=
-* {{Key|name}}
-* {{Key|operator}}
-* {{Key|addr}}
-* {{Key|contact|subkey=*}}
-|implies= 
-* {{Tag|landuse|education}}
-|seeAlso={{Key|campus}} 
+
+- {{Key|name}}
+- {{Key|operator}}
+- {{Key|addr}}
+- {{Key|contact|subkey=*}
+|
+|seeAlso={{Key|campus}}
 |status=approved
-|statuslink=Proposal:University Campus (tertiary education)
+|statuslinh=
 }}
 
-{{otheruses|OSM activities by the scientific community|link=Research}}
-
-The tag {{Tag|amenity|university}} is used to map a university: an institution of higher education, designed for instruction, examination, or both, of students in many branches of advanced learning.
-
-== How to map ==
-Universities typically occupy a large area, so it is recommended to create an area around the entire {{Key|campus}} with the {{Tag|amenity|university}} tag, plus a {{Key|name}} tag at least. For a more complex multi-site facility then ideally it will be mapped using a [[Relation:multipolygon|multipolygon]]. There should not be a node and area for the same university.
-
-Individual elements of the university should not be tagged with {{Tag|amenity|university}} but can be mapped with {{Key|operator}} and the name of the university, for example {{Tag|operator||University College London}}. Land and building owned by the university but not used for university purposes (ie not used for teaching, research, administration or accommodation - although note the below on accommodation) should not be included in this boundary. Where a university owns land and building for investment or future use these should be tagged appropriately with {{Tag|operator||blar university}}. 
-
-When the university accommodates students on a separate site to the site where teaching and research takes place, then the tagging {{Tag|landuse|residential}} + {{Tag|residential|university}} can be used (also use {{Key|operator}}). Where it is not easily discernible that residential land belongs to the university (no signs, barriers or other distinct features), consider avoiding mapping the area as a university. The building itself can be included in the university relation, and the operator tag used. 
-
-Buildings, entrances ({{Key|entrance}}) {{Tag|highway|footway}}, {{Tag|highway|steps}}, {{Tag|amenity|parking}} gardens, bars, restaurants, shops, and much more besides may be mapped as usual within university area.
-
-=== Complex areas ===
-
-Many universities are spread around a city or a larger geographical area. There are currently multiple ways to map this:
-
-* Use a [[Relation:multipolygon|multipolygon relation]] for the areas that define the university campus - works well for universities with well defined areas, including ones with disjointed parts<ref>example: [https://www.openstreetmap.org/relation/3830877 AGH in Kraków]</ref>.
-* Use a [[Relation:multipolygon|multipolygon relation]] that also includes individual buildings (with role {{Role|outer}}) that are not on a specific campus<ref>example: [https://www.openstreetmap.org/relation/8639592 Universität Tübingen]</ref>.
-* Use a [[Relation:multipolygon|multipolygon relation]] that includes nodes as members - not fully correct as technically such multipolygons are not valid. Still, many data consumers can process them. In some cases node members may be extremely hard to turn into areas, maybe even de facto impossible (university uses just single room in building - "all you have is the door bell on the street level").
-
-==== Separate campuses ====
-
-Separate campuses (or the areas of separate campuses) can be included in the same [[Relation:multipolygon|multipolygon relation]]. Only use {{Tag|amenity|university}} on separate campuses (that are individually mapped as ways or relations) if they have separate students, courses and faculty: in this case mapping each campus as a {{Tag|amenity|university}} separately is appropriate<ref>example: [https://www.openstreetmap.org/way/360810864 III Kampus Uniwersytetu Jagiellońskiego], a campus that is part of [http://overpass-turbo.eu/s/Qv2 Uniwersytetu Jagiellońskiego]</ref>. Also use {{Key|operator}} to indicate the university name.
-
-{| class="wikitable"
-|-
-! {{Key|campus}}
-|-
-| {{taginfo2|campus}}
-|}
-
-
-=== Faculties and departments ===
-Current usage on taginfo indicates that users start mapping faculties with the key {{Key|faculty}} and departments with the key {{Key|department}}. As these are likely formalized values the suggestion is to use English words, replace spaces with underscores, don't capitalize and don't concatenate refs in the faculty tag (e.g. don't tag "09 Chemistry" but use "chemistry" and put "09" in the ref).{{Ambox
- | type  = warning
- | text  = The tag {{Key|department}} is used for several meanings, which is discouraged.
- | small  = left
- }}
-
-As the main tag, [https://taginfo.openstreetmap.org/keys/university#values university=*] is currently used with values such as {{tag|university||institute}}, {{tag|university||faculty}} and {{tag|university||department}}.
- 
-{| class="wikitable"
-|-
-! {{Key|faculty}} || {{Key|department}}
-|-
-| {{taginfo2|faculty}} || {{taginfo2|department}}
-|}
-
-=== Common mistakes when mapping a university ====
-
-* Using {{Tag|amenity|university}} on each separate area/part of a single university campus<br>'''Incorrect''': Each separate part of a single campus is not a separate university<ref>See [[One feature, one OSM element]]</ref>.<br>'''Correct''': Map a university campus as a [[Relation:multipolygon|multipolygon relation]] with a single {{Tag|amenity|university}} tag.
-* Using {{Tag|amenity|university}} on every building of a university<br>'''Incorrect''': each building is not a university.<br>'''Correct''': Map each university building as {{Tag|building|university}}<ref>example: [https://www.openstreetmap.org/way/100633498 Jan Mouton Learning Centre], a building that is part of [https://www.openstreetmap.org/relation/17241949 Stellenbosch University]</ref> and use {{Key|operator}} to indicate the university name.
-
-== Similar tags and proposals ==
-* {{Tag|amenity|research_institute}} - An establishment endowed for doing research.
-* {{Tag|amenity|college}} - A place for "further education", usually a post-secondary education institution, rather than an institution of "higher education"
-* {{Tag|amenity|school}} - Secondary and Primary schools, which use a similar tagging system.
-* [[Proposed features/University Campus (tertiary education)]] - original proposal for this tag
-* {{Tag|amenity|hospital}} - Hospitals can be large institutions comprising many buildings. We should follow a similar approach when mapping them
-* {{Tag|building|university}} - buildings constructed as university buildings
-* {{Tag|residential|university}} - residential area, added to {{Tag|landuse|residential}}
-
-== Example ==
-{{relation|7726458|University of Bergen}}
-<gallery>
-File:UZI-02.JPG|University of Zurich ({{way|37345941}}) 
-</gallery>
-
 == Rendering ==
-* [[File:Amenity university.svg]] - [[HOT style|Humanitarian map style]] - [https://www.openstreetmap.org/#layers=H Map link]
 
-== Footnotes ==
-<references/>
-
-{{RelatedTermList|{{RelatedTerm|school}} {{RelatedTerm|academy}} {{RelatedTerm|institution}} {{RelatedTerm|university}} {{RelatedTerm|college}} {{RelatedTerm|faculty}}}}
+- [[File:Amenity university.svg]]
