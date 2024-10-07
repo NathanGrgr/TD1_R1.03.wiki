@@ -1,102 +1,87 @@
-{{ValueDescription
-|key=amenity
-|value=university
-|image=File:Dscf1076 600.jpg
-|description=An educational institution designed for instruction, examination, or both, of students in many branches of advanced learning.
-|group=education
-|osmcarto-rendering-node=File:Rendering-amenity-university.png
-|osmcarto-rendering-node-size=125px
-|osmcarto-rendering-area=File:Rendering-area-amenity-school.png
-|osmcarto-rendering-area-size=125px
-|onNode=yes
-|onWay=no
-|onArea=yes
-|onRelation=yes
-|combination=
-* {{Key|name}}
-* {{Key|operator}}
-* {{Key|addr}}
-* {{Key|contact|subkey=*}}
-|implies= 
-* {{Tag|landuse|education}}
-|seeAlso={{Key|campus}} 
-|status=approved
-|statuslink=Proposal:University Campus (tertiary education)
+{{Short description|2023 horror video game}}
+{{Use mdy dates|date=November 2023}}
+{{Infobox video game
+| title = Lethal Company
+| image = Lethal Company Steam cover.jpg
+| developer = Zeekerss
+| publisher = Zeekerss
+| engine = [[Unity (engine)|Unity]]<ref>{{cite web|url=https://blog.unity.com/games/made-with-unity-2023-review|title=Made with Unity: 2023 in review|work=[[Unity Technologies]]|last1=Saver|first1=Michael|last2=Pung|first2=Julia|last3=Stanton|first3=Devon|date=2024-01-04|accessdate=2024-01-13|archive-date=January 13, 2024|archive-url=https://web.archive.org/web/20240113211703/https://blog.unity.com/games/made-with-unity-2023-review|url-status=live}}</ref>
+| platforms = [[Microsoft Windows|Windows]]
+| genre = [[Survival horror]]<ref name="ign-lethal-company" />
+| modes = [[Single-player]], [[multiplayer]]
+| released = October 23, 2023<br/>([[early access]])
 }}
 
-{{otheruses|OSM activities by the scientific community|link=Research}}
+'''''Lethal Company''''' is an <!-- DO NOT REMOVE UPCOMING. Per [[WP:VG/DATE]], early access games are considered upcoming -->upcoming<!-- DO NOT REMOVE UPCOMING. Per [[WP:VG/DATE]], early access games are considered upcoming --> [[Cooperative video game|cooperative]] [[survival horror]] video game developed and published by Zeekerss. It was released in [[early access]] in October 2023 and gained popularity on the [[Steam (service)|Steam]] storefront.
 
-The tag {{Tag|amenity|university}} is used to map a university: an institution of higher education, designed for instruction, examination, or both, of students in many branches of advanced learning.
+In ''Lethal Company'', players obtain and sell scrap from abandoned, industrialized [[Exomoon|exomoons]] while avoiding traps, environmental hazards, monsters, and the hostile [[fauna]]. As employees of "The Company", players must sell enough scrap to meet a series of increasing profit quotas until they inevitably fail and the game starts over.
 
-== How to map ==
-Universities typically occupy a large area, so it is recommended to create an area around the entire {{Key|campus}} with the {{Tag|amenity|university}} tag, plus a {{Key|name}} tag at least. For a more complex multi-site facility then ideally it will be mapped using a [[Relation:multipolygon|multipolygon]]. There should not be a node and area for the same university.
+== Gameplay ==
+[[File:Lethal Company gameplay screenshot.png|thumb|A player using a walkie-talkie in a forest.|left|250px]]''Lethal Company'' is a [[cooperative video game]] for up to four players played in [[First-person (video games)|first-person perspective]]. Set in a [[retrofuturism|retrofuturistic]] setting, players work as contracted employees of "The Company". They can communicate with each other through the in-game [[proximity chat]], as well as proximity text chat. Players are tasked with visiting abandoned moons to collect as much scrap as possible. Each moon has one facility containing [[procedurally-generated]] rooms, alongside valuable scrap, hazardous traps, and malicious creatures. Players must work quickly and return to their ship before midnight, or the [[autopilot]] will leave without them. If there are no living players on board the ship as it leaves the planet, all collected scrap will be lost. Collected scrap is sold at the Company moon, 71-Gordion, to obtain Company credits.<ref name="ign-lethal-company" /><ref>{{cite news |last1=Valentina Stella |first1=Marloes |date=24 November 2023 |title=How to make money in Lethal Company |url=https://www.gamesradar.com/lethal-company-money/ |url-status=live |archive-url=https://web.archive.org/web/20231129004927/https://www.gamesradar.com/lethal-company-money/ |archive-date=November 29, 2023 |access-date=29 November 2023 |work=[[GamesRadar+]] |language=en}}</ref> At the end of each deadline, if the players sell enough scrap to reach the required quota, they will begin another three-day cycle with a higher profit goal. Failure to meet the Company's quota results in players being ejected into space; this constitutes a [[Game over|game over.]]<ref>{{Cite web |last=Jain |first=Sanyam |date=2023-12-16 |title=Lethal Company: Complete Guide |url=https://www.thegamer.com/lethal-company-complete-guide/ |access-date=2023-12-31 |website=TheGamer |language=en |archive-date=January 14, 2024 |archive-url=https://web.archive.org/web/20240114162924/https://www.thegamer.com/lethal-company-complete-guide/ |url-status=live }}</ref>
 
-Individual elements of the university should not be tagged with {{Tag|amenity|university}} but can be mapped with {{Key|operator}} and the name of the university, for example {{Tag|operator||University College London}}. Land and building owned by the university but not used for university purposes (ie not used for teaching, research, administration or accommodation - although note the below on accommodation) should not be included in this boundary. Where a university owns land and building for investment or future use these should be tagged appropriately with {{Tag|operator||blar university}}. 
+Players may only carry four items at a time, including one item requiring both hands. Two-handed scrap items, while typically the most valuable, prevent one from performing certain actions when held, like climbing ladders and picking up more items. All carriable equipment (such as [[Flashlight|flashlights]] or [[Walkie-talkie|walkie-talkies]]) and pieces of scrap require one free item slot each. Players can use their ship's onboard [[computer terminal]] to navigate to moons and spend their earned Company credits on equipment and humorous ship accessories, such as a shower or toilet. The terminal may also be used to view the positions of other players, open security doors, or temporarily disable landmines and turrets inside the facility.<ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |title=Lethal Company Terminal Commands - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Lethal_Company_Terminal_Commands |access-date=2024-01-02 |website=IGN |date=December 20, 2023 |language=en |archive-date=March 2, 2024 |archive-url=https://web.archive.org/web/20240302161053/https://www.ign.com/wikis/lethal-company/Lethal_Company_Terminal_Commands |url-status=live }}</ref>
 
-When the university accommodates students on a separate site to the site where teaching and research takes place, then the tagging {{Tag|landuse|residential}} + {{Tag|residential|university}} can be used (also use {{Key|operator}}). Where it is not easily discernible that residential land belongs to the university (no signs, barriers or other distinct features), consider avoiding mapping the area as a university. The building itself can be included in the university relation, and the operator tag used. 
+The game offers twelve playable moons, including the Company's moon where collected scrap is sold. Moons differ in which and how many monsters spawn, as well as the amount and value of scrap available. Players must spend credits to access the most dangerous and lucrative moons.<ref name=":0">{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |display-authors=etal |title=Lethal Company Moons - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Lethal_Company_Moons |access-date=2023-12-29 |website=IGN |date=November 23, 2023 |language=en |archive-date=December 19, 2023 |archive-url=https://web.archive.org/web/20231219122558/https://www.ign.com/wikis/lethal-company/Lethal_Company_Moons |url-status=live }}</ref> Moons may randomly have dangerous weather conditions or hazards such as fog, quicksand, lightning storms, flooding, or [[solar eclipses]] that hinder players' progress.<ref name=":0"/><ref>{{Cite web |last=Shi |first=Annie |date=2023-12-23 |title=Lethal Company: Weather Conditions, Explained |url=https://www.thegamer.com/lethal-company-weather-conditions-explained/ |access-date=2023-12-31 |website=TheGamer |language=en |archive-date=January 14, 2024 |archive-url=https://web.archive.org/web/20240114162627/https://www.thegamer.com/lethal-company-weather-conditions-explained/ |url-status=live }}</ref>
 
-Buildings, entrances ({{Key|entrance}}) {{Tag|highway|footway}}, {{Tag|highway|steps}}, {{Tag|amenity|parking}} gardens, bars, restaurants, shops, and much more besides may be mapped as usual within university area.
+Players encounter a variety of creatures while exploring. Most are found inside each moon's facility, but some will spawn outdoors. Most entities are hostile towards the players, though some creatures, like the Spore Lizard and Hoarding Bug, will remain passive until provoked.<ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |date=2023-12-21 |title=Spore Lizard - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Spore_Lizard |access-date=2024-01-08 |website=IGN |language=en |archive-date=January 8, 2024 |archive-url=https://web.archive.org/web/20240108005222/https://www.ign.com/wikis/lethal-company/Spore_Lizard |url-status=live }}</ref><ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |date=2023-12-21 |title=Hoarding Bug - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Hoarding_Bug |access-date=2024-01-08 |website=IGN |language=en |archive-date=February 1, 2024 |archive-url=https://web.archive.org/web/20240201131118/https://www.ign.com/wikis/lethal-company/Hoarding_Bug |url-status=live }}</ref><ref name=":1">{{Cite news |last=Writer |first=Kiera Mills Guides |last2=Mills |first2=Kiera |date=2024-02-08 |title=All Lethal Company monsters and how to beat them |url=https://www.rockpapershotgun.com/lethal-company-monsters |access-date=2024-05-02 |work=Rock, Paper, Shotgun |language=en}}</ref> The game's monsters include the Thumper, a two-legged beast that can reach high speeds but is bad at making tight turns, and the Bracken, a humanoid creature that stalks its prey before snapping its neck, but runs away when spotted.<ref name=":1" /><ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |title=Bracken - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Bracken |access-date=2023-12-30 |website=IGN |date=December 19, 2023 |language=en |archive-date=February 18, 2024 |archive-url=https://web.archive.org/web/20240218153000/https://www.ign.com/wikis/lethal-company/Bracken |url-status=live }}</ref><ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |title=Thumper - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Thumper |access-date=2023-12-30 |website=IGN |date=December 21, 2023 |language=en |archive-date=January 18, 2024 |archive-url=https://web.archive.org/web/20240118073421/https://www.ign.com/wikis/lethal-company/Thumper |url-status=live }}</ref> One of the most dangerous enemies is the Jester, an invincible creature inside a giant [[jack-in-the-box]]. It wanders harmlessly until it spots a player, whereupon it will begin following them while turning its crank. After popping open, it will hunt and kill all players in the facility.<ref name=":1" /><ref>{{Cite web |last1=Rothery |first1=Jen |last2=Stella |first2=Marloes Valentina |last3=Brandon |display-authors=etal |title=Jester - Lethal Company Guide |url=https://www.ign.com/wikis/lethal-company/Jester |access-date=2023-12-30 |website=IGN |date=December 21, 2023 |language=en |archive-date=January 18, 2024 |archive-url=https://web.archive.org/web/20240118073420/https://www.ign.com/wikis/lethal-company/Jester |url-status=live }}</ref>
 
-=== Complex areas ===
+== Development ==
+Zeekerss previously developed games on the game creation platform ''[[Roblox]]''.<ref name="vg247-lethal-company" /><ref>{{Cite news |last=Lane |first=Rick |date=2023-11-20 |title=Co-op horror game Lethal Company costs $10 and is outselling Call of Duty on Steam |language=en |work=PC Gamer |url=https://www.pcgamer.com/co-op-horror-game-lethal-company-costs-dollar10-and-is-outselling-call-of-duty-on-steam/ |access-date=2023-12-03 |archive-date=December 5, 2023 |archive-url=https://web.archive.org/web/20231205213535/https://www.pcgamer.com/co-op-horror-game-lethal-company-costs-dollar10-and-is-outselling-call-of-duty-on-steam/ |url-status=live }}</ref> ''Lethal Company'' was released in [[early access]] for [[Microsoft Windows]] on October 23, 2023.<ref name="vg247-lethal-company" /><ref name="ign-lethal-company-2" /> Zeekerss said he plans to finish the game within six months.<ref>{{Cite web |last=Gould |first=Elie |date=2023-11-16 |title=I got chased by man-eating spiders in Lethal Company, and all I got was this crummy teapot |url=https://www.techradar.com/gaming/pc-gaming/i-got-chased-by-man-eating-spiders-in-lethal-company-and-all-i-got-was-this-crummy-teapot |access-date=2023-12-10 |website=TechRadar |language=en |archive-date=December 14, 2023 |archive-url=https://web.archive.org/web/20231214145540/https://www.techradar.com/gaming/pc-gaming/i-got-chased-by-man-eating-spiders-in-lethal-company-and-all-i-got-was-this-crummy-teapot |url-status=live }}</ref> He also expressed a desire for content updates to evoke the feeling of breaking into an "alien zoo" and unleashing all the animals.<ref>{{Cite news |last=Bolding |first=Jonathan |date=2024-02-10 |title=Lethal Company dev thinking updates should be 'bigger and less frequent' and 'like I broke into an alien zoo' |url=https://www.pcgamer.com/lethal-company-dev-thinking-updates-should-be-bigger-and-less-frequent-and-like-i-broke-into-an-alien-zoo/ |access-date=2024-02-17 |work=PC Gamer |language=en |archive-date=February 22, 2024 |archive-url=https://web.archive.org/web/20240222012312/https://www.pcgamer.com/lethal-company-dev-thinking-updates-should-be-bigger-and-less-frequent-and-like-i-broke-into-an-alien-zoo/ |url-status=live }}</ref><ref>{{Cite news |date=2024-02-11 |title=Lethal Company dev wants future updates to feel like they "broke into an alien zoo and released the animals" |url=https://www.eurogamer.net/lethal-company-dev-wants-future-updates-to-feel-like-they-broke-into-an-alien-zoo-and-released-the-animals |access-date=2024-02-12 |work=Eurogamer.net |language=en |archive-date=February 26, 2024 |archive-url=https://web.archive.org/web/20240226122552/https://www.eurogamer.net/lethal-company-dev-wants-future-updates-to-feel-like-they-broke-into-an-alien-zoo-and-released-the-animals |url-status=live }}</ref>
 
-Many universities are spread around a city or a larger geographical area. There are currently multiple ways to map this:
+==Reception==
+''Lethal Company'' has received critical acclaim on the [[E-commerce|online storefront]] [[Steam (service)|Steam]], topping the platform's Global Top Seller list and having 100,000 concurrent players in November 2023.<ref>{{cite news |last1=Gerblick |first1=Jordan |date=21 November 2023 |title=Steam's new viral co-op horror hit has 30,000 'overwhelmingly positive' reviews and 100,000 peak players, rivaling Call of Duty, PUBG, and Apex Legends |language=en |work=[[GamesRadar+]] |url=https://www.gamesradar.com/steams-new-viral-co-op-horror-hit-has-30000-overwhelmingly-positive-reviews-and-100000-peak-players-rivaling-call-of-duty-pubg-and-apex-legends/ |url-status=live |access-date=1 December 2023 |archive-url=https://web.archive.org/web/20231128084602/https://www.gamesradar.com/steams-new-viral-co-op-horror-hit-has-30000-overwhelmingly-positive-reviews-and-100000-peak-players-rivaling-call-of-duty-pubg-and-apex-legends/ |archive-date=November 28, 2023}}</ref><ref name="ign-lethal-company-2">{{cite news |last1=Dinsdale |first1=Ryan |date=20 November 2023 |title=Lethal Company, Steam's Latest Hit, Reaches 100,000 Concurrent Players |language=en |work=IGN |url=https://www.ign.com/articles/lethal-company-steams-latest-hit-reaches-100000-concurrent-players |url-status=live |access-date=1 December 2023 |archive-url=https://web.archive.org/web/20231129021013/https://www.ign.com/articles/lethal-company-steams-latest-hit-reaches-100000-concurrent-players |archive-date=November 29, 2023}}</ref><ref name="gamesradar-lethal-company">{{cite news |last1=Wood |first1=Austin |date=27 November 2023 |title=In under 6 weeks, co-op hit Lethal Company passes Baldur's Gate 3 and Resident Evil 4 to become the highest-rated Steam release of 2023 |url=https://www.gamesradar.com/in-under-6-weeks-co-op-hit-lethal-company-passes-baldurs-gate-3-and-resident-evil-4-to-become-the-highest-rated-steam-release-of-2023/ |url-status=live |archive-url=https://web.archive.org/web/20231128125857/https://www.gamesradar.com/in-under-6-weeks-co-op-hit-lethal-company-passes-baldurs-gate-3-and-resident-evil-4-to-become-the-highest-rated-steam-release-of-2023/ |archive-date=November 28, 2023 |access-date=29 November 2023 |work=[[GamesRadar+]] |language=en}}</ref><ref>{{Cite web |last=Kerr |first=Chris |date=November 20, 2023 |title=Indie horror Lethal Company tops 100,000 concurrent users on Steam |url=https://www.gamedeveloper.com/business/indie-horror-lethal-company-tops-100-000-concurrent-users-on-steam |access-date=2024-05-02 |website=www.gamedeveloper.com |language=en}}</ref> Its popularity has been attributed to social media<ref>{{Cite web |last=Diaz |first=Ana |date=2024-01-17 |title=Lethal Company was bound to blow up — and now it's everywhere on social media |url=https://www.polygon.com/24040561/lethal-company-roblox-popularity-explained |access-date=2024-02-18 |website=Polygon |language=en-US |archive-date=March 5, 2024 |archive-url=https://web.archive.org/web/20240305230528/https://www.polygon.com/24040561/lethal-company-roblox-popularity-explained |url-status=live }}</ref><ref>{{Cite news |last=Ridley |first=Jacob |date=2023-12-25 |title=Lethal Company is a viral hit in no small part thanks to all the intense shouting |url=https://www.pcgamer.com/lethal-company-is-a-viral-hit-in-no-small-part-thanks-to-all-the-intense-shouting/ |access-date=2024-05-15 |work=[[PC Gamer]] |language=en}}</ref> and compared to the similar horror game ''[[Phasmophobia (video game)|Phasmophobia]]''.<ref>{{Cite news |last=Tarason |first=Dominic |date=2023-11-24 |title=Lethal Company's co-op horror comedy is like an immediately more chaotic and deadly Phasmophobia |language=en |work=PC Gamer |url=https://www.pcgamer.com/lethal-companys-co-op-horror-comedy-is-like-phasmophobia-but-immediately-more-chaotic-and-deadly/ |access-date=2023-12-29 |archive-date=December 29, 2023 |archive-url=https://web.archive.org/web/20231229192433/https://www.pcgamer.com/lethal-companys-co-op-horror-comedy-is-like-phasmophobia-but-immediately-more-chaotic-and-deadly/ |url-status=live }}</ref><ref>{{Cite web |last=Koselke |first=Anna |date=2023-11-10 |title=Phasmophobia fans, you can't miss this chaotic new horror game |url=https://www.pcgamesn.com/lethal-company/new-phasmophobia |access-date=2023-12-30 |website=[[PCGamesN]] |language=en-US |archive-date=December 30, 2023 |archive-url=https://web.archive.org/web/20231230172058/https://www.pcgamesn.com/lethal-company/new-phasmophobia |url-status=live }}</ref><ref>{{Cite news |last=Bell |first=Alice |date=2024-04-26 |title=I respect Lethal Company's dedication to being a slapstick-fest that makes zero sense whatsoever |url=https://www.rockpapershotgun.com/i-respect-lethal-companys-dedication-to-being-a-slapstick-fest-that-makes-zero-sense-whatsoever |access-date=2024-04-28 |work=Rock, Paper, Shotgun |language=en |archive-date=April 26, 2024 |archive-url=https://web.archive.org/web/20240426201340/https://www.rockpapershotgun.com/i-respect-lethal-companys-dedication-to-being-a-slapstick-fest-that-makes-zero-sense-whatsoever |url-status=live }}</ref> 
 
-* Use a [[Relation:multipolygon|multipolygon relation]] for the areas that define the university campus - works well for universities with well defined areas, including ones with disjointed parts<ref>example: [https://www.openstreetmap.org/relation/3830877 AGH in Kraków]</ref>.
-* Use a [[Relation:multipolygon|multipolygon relation]] that also includes individual buildings (with role {{Role|outer}}) that are not on a specific campus<ref>example: [https://www.openstreetmap.org/relation/8639592 Universität Tübingen]</ref>.
-* Use a [[Relation:multipolygon|multipolygon relation]] that includes nodes as members - not fully correct as technically such multipolygons are not valid. Still, many data consumers can process them. In some cases node members may be extremely hard to turn into areas, maybe even de facto impossible (university uses just single room in building - "all you have is the door bell on the street level").
+Kelsey Raynor of ''[[VG247]]'' noted that the game "...might not look like much given its grisly [[cel shading|cel-shaded]] graphics, but fans are wholly obsessed with ''Lethal Company'', and its gruesome aesthetic is clearly just another part of its charm."<ref name="vg247-lethal-company">{{Cite web|url=https://www.vg247.com/steam-game-going-viral-and-easy-to-see-why|title=This $10 Steam game is going massively viral, and it's easy to see why|first=Kelsey|last=Raynor|date=November 16, 2023|website=[[VG247]]|access-date=November 17, 2023|archive-date=November 16, 2023|archive-url=https://web.archive.org/web/20231116201928/https://www.vg247.com/steam-game-going-viral-and-easy-to-see-why|url-status=live}}</ref> Gabriel Moss of ''[[IGN]]'' said that "''Lethal Company'' already instills a sense of wonder", and that the game's co-op loot hunts "manage to transcend its limited content and missing systems."<ref name="ign-lethal-company">{{cite news |last1=Moss |first1=Gabriel |title=Lethal Company Early Access Review |url=https://ign.com/articles/lethal-company-early-access-review |access-date=30 November 2023 |work=IGN |date=29 November 2023 |language=en |archive-date=November 30, 2023 |archive-url=https://web.archive.org/web/20231130013746/https://www.ign.com/articles/lethal-company-early-access-review |url-status=live }}</ref> [[PCGamesN]] included ''Lethal Company'' on its listing of best horror games available on PC.<ref>{{cite news | last1=Lees | first1=Gina | title=21 of the best horror games to play right now | access-date=17 April 2024 | work=PCGamesN | date=12 March 2024 | url=https://www.pcgamesn.com/15-best-horror-games-pc | archive-date=April 16, 2024 | archive-url=https://web.archive.org/web/20240416192527/https://www.pcgamesn.com/15-best-horror-games-pc | url-status=live }}</ref>
 
-==== Separate campuses ====
+According to an approximate estimate by Push To Talk, Lethal Company has sold more than 10 million copies as of January 2024.<ref>{{cite news |author=Ryan K. |first=Rigney |date=19 January 2024 |title=The 10-Year Journey Behind Lethal Company’s Success |url=https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies |url-status=live |archive-url=https://web.archive.org/web/20240119202657/https://www.pushtotalk.gg/p/how-lethal-company-sold-10-million-copies |archive-date=19 January 2024 |access-date=June 24, 2024 |work=Push To Talk}}</ref>
 
-Separate campuses (or the areas of separate campuses) can be included in the same [[Relation:multipolygon|multipolygon relation]]. Only use {{Tag|amenity|university}} on separate campuses (that are individually mapped as ways or relations) if they have separate students, courses and faculty: in this case mapping each campus as a {{Tag|amenity|university}} separately is appropriate<ref>example: [https://www.openstreetmap.org/way/360810864 III Kampus Uniwersytetu Jagiellońskiego], a campus that is part of [http://overpass-turbo.eu/s/Qv2 Uniwersytetu Jagiellońskiego]</ref>. Also use {{Key|operator}} to indicate the university name.
-
-{| class="wikitable"
+=== Awards ===
+{| class="wikitable sortable"
+! Award
+! Date
+! Category
+! Result
+! {{refh}}
 |-
-! {{Key|campus}}
+| rowspan="2" |[[The Steam Awards]]
+| rowspan="2" |January 2, 2024
+| Game of the Year
+| {{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite news |last=Blake |first=Vikki |date=2023-12-16 |title=The Steam Awards 2023 shortlist has been revealed - here's what Steam players think are 2023's best games |url=https://www.eurogamer.net/the-steam-awards-2023-shortlist-has-been-revealed-heres-what-steam-players-think-are-2023s-best-games |url-status=live |archive-url=https://web.archive.org/web/20231229050021/https://www.eurogamer.net/the-steam-awards-2023-shortlist-has-been-revealed-heres-what-steam-players-think-are-2023s-best-games |archive-date=2023-12-29 |access-date=2023-12-29 |work=[[Eurogamer]] |language=en}}</ref><ref>{{Cite web |last=Dicarlo |first=John |date=2024-01-02 |title=Steam Announces Winners of 2023 Steam Awards |url=https://gamerant.com/steam-awards-2023-winners/ |url-status=live |archive-url=https://web.archive.org/web/20240102202431/https://gamerant.com/steam-awards-2023-winners/ |archive-date=2024-01-02 |access-date=2024-01-02 |website=Game Rant |language=en}}</ref>
 |-
-| {{taginfo2|campus}}
-|}
-
-
-=== Faculties and departments ===
-Current usage on taginfo indicates that users start mapping faculties with the key {{Key|faculty}} and departments with the key {{Key|department}}. As these are likely formalized values the suggestion is to use English words, replace spaces with underscores, don't capitalize and don't concatenate refs in the faculty tag (e.g. don't tag "09 Chemistry" but use "chemistry" and put "09" in the ref).{{Ambox
- | type  = warning
- | text  = The tag {{Key|department}} is used for several meanings, which is discouraged.
- | small  = left
- }}
-
-As the main tag, [https://taginfo.openstreetmap.org/keys/university#values university=*] is currently used with values such as {{tag|university||institute}}, {{tag|university||faculty}} and {{tag|university||department}}.
- 
-{| class="wikitable"
+|Better With Friends
+|{{Won}}
 |-
-! {{Key|faculty}} || {{Key|department}}
+|[[The Streamer Awards]]
+| February 17, 2024
+| Stream Game of the Year
+| {{won}}
+| <ref>{{cite web |last1=Michael |first1=Cale |last2=Taifalos |first2=Nicholas |title=Streamer Awards 2024: All results and winners for every category |url=https://dotesports.com/streaming/news/streamer-awards-2024-all-results-and-winners-for-every-category |website=Dot Esports |publisher=[[Gamurs]] |access-date=18 February 2024 |date=18 February 2024 |archive-date=March 9, 2024 |archive-url=https://web.archive.org/web/20240309165034/https://dotesports.com/streaming/news/streamer-awards-2024-all-results-and-winners-for-every-category |url-status=live }}</ref>
 |-
-| {{taginfo2|faculty}} || {{taginfo2|department}}
-|}
+|[[20th British Academy Games Awards]]
+| April 11, 2024
+| EE Player's Choice Award
+| {{nominated}}
+| <ref>{{cite web|url=https://www.bafta.org/games/awards/2024-nominations-winners|title=20th BAFTA Games Awards: The Nominations|publisher=[[BAFTA]]|date=7 March 2024|access-date=12 April 2024|archive-date=April 12, 2024|archive-url=https://web.archive.org/web/20240412093521/https://www.bafta.org/games/awards/2024-nominations-winners|url-status=live}}</ref>
+|-
+|}The player avatar appears in the online video game ''[[Fortnite]]'' as "The Employee", which was added to the game in June 2024 alongside additional cosmetics and an emote based on ''Lethal Company''.<ref>{{Cite web |last=Bardhan |first=Ashley |date=31 May 2024 |title=Lethal Company dev celebrates his game being added to Fortnite by wiping out an entire squad of his characters |url=https://www.gamesradar.com/games/battle-royale/lethal-company-dev-celebrates-his-game-being-added-to-fortnite-by-wiping-out-an-entire-squad-of-his-characters/ |access-date=June 14, 2024 |publisher=[[GamesRadar+]]}}</ref>
 
-=== Common mistakes when mapping a university ====
+== References ==
+{{reflist}}
 
-* Using {{Tag|amenity|university}} on each separate area/part of a single university campus<br>'''Incorrect''': Each separate part of a single campus is not a separate university<ref>See [[One feature, one OSM element]]</ref>.<br>'''Correct''': Map a university campus as a [[Relation:multipolygon|multipolygon relation]] with a single {{Tag|amenity|university}} tag.
-* Using {{Tag|amenity|university}} on every building of a university<br>'''Incorrect''': each building is not a university.<br>'''Correct''': Map each university building as {{Tag|building|university}}<ref>example: [https://www.openstreetmap.org/way/100633498 Jan Mouton Learning Centre], a building that is part of [https://www.openstreetmap.org/relation/17241949 Stellenbosch University]</ref> and use {{Key|operator}} to indicate the university name.
+== External links ==
+* {{Cite AV media |title=Lethal Company - Announcement Teaser |url=https://www.youtube.com/watch?v=Vt08pWqO6Og|date=July 8, 2022|type=Trailer}}
 
-== Similar tags and proposals ==
-* {{Tag|amenity|research_institute}} - An establishment endowed for doing research.
-* {{Tag|amenity|college}} - A place for "further education", usually a post-secondary education institution, rather than an institution of "higher education"
-* {{Tag|amenity|school}} - Secondary and Primary schools, which use a similar tagging system.
-* [[Proposed features/University Campus (tertiary education)]] - original proposal for this tag
-* {{Tag|amenity|hospital}} - Hospitals can be large institutions comprising many buildings. We should follow a similar approach when mapping them
-* {{Tag|building|university}} - buildings constructed as university buildings
-* {{Tag|residential|university}} - residential area, added to {{Tag|landuse|residential}}
-
-== Example ==
-{{relation|7726458|University of Bergen}}
-<gallery>
-File:UZI-02.JPG|University of Zurich ({{way|37345941}}) 
-</gallery>
-
-== Rendering ==
-* [[File:Amenity university.svg]] - [[HOT style|Humanitarian map style]] - [https://www.openstreetmap.org/#layers=H Map link]
-
-== Footnotes ==
-<references/>
-
-{{RelatedTermList|{{RelatedTerm|school}} {{RelatedTerm|academy}} {{RelatedTerm|institution}} {{RelatedTerm|university}} {{RelatedTerm|college}} {{RelatedTerm|faculty}}}}
+[[Category:Upcoming video games]]
+[[Category:Cooperative video games]]
+[[Category:Dystopian video games]]
+[[Category:Early access video games]]
+[[Category:Horror video games]]
+[[Category:Indie games]]
+[[Category:Roguelike video games]]
+[[Category:Video games about extraterrestrial life]]
+[[Category:Open-world video games]]
+[[Category:Post-apocalyptic video games]]
+[[Category:Science fiction video games]]
+[[Category:Windows games]]
+[[Category:2020s horror video games]]
