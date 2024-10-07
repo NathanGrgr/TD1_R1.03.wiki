@@ -1,1 +1,0 @@
-[[https://github.com/NathanGrgr/TD1_R1.03/blob/main/Lethal_Company.webp|alt=Lethal]]
