@@ -1,0 +1,8 @@
+Welcome to the TD1_R1.03 wiki!
+
+{{Short decription | 2024 horror video game}}
+{{Infobox video game
+|title = Lethal Company
+|image = Lethal Company Steam cover.jpg
+|developer = Zeekerss
+|publisher = Zeekerss
