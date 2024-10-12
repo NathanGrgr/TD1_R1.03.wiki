@@ -1,1 +1,9 @@
-[[Lethal Company]] [[Bestiaire Lethal Company]] [[Objets]]
+
+Présentation globale de Léthale company:
+[[Lethal Company]] 
+
+Tous les monstres avec leurs spécifités :
+[[Bestiaire Lethal Company]] 
+
+Objets achetables :
+[[Objets]]
