@@ -1,0 +1,41 @@
+
+'''Les éléments achetables depuis le terminal grâce à l'argent reçues par la Company.'''
+
+'''Nom de l'objet suivie de son prix en unité arbitraire.'''
+
+== Objets ==
+
+* '''Walkie-talkie''' – 12 :  Paire de dispositifs pour la communication entre employés. Utile pour laisser quelqu’un en arrière pour observer et informer sur le bestiaire.
+
+* '''Flashlight''' – 15 :  Outil essentiel pour explorer les bâtiments désaffectés du jeu. Fournit de la lumière dans les environnements sombres.
+
+* '''Shovel''' – 30 :  Arme rare, utile contre certains monstres. Non efficace sur toutes les créatures du bestiaire.
+
+* '''Lockpicker''' – 20 :  Permet d’ouvrir les portes verrouillées. Bon investissement pour explorer rapidement sans chercher de clés.
+
+* '''Pro-flashlight''' – 25 :  Version améliorée de la lampe de poche, avec une lumière plus intense et une plus grande portée.
+
+* '''Stun grenade''' – 40 :  Grenade assommante. Doit être lancée rapidement après avoir dégoupillé. N’a aucun effet sur les Circuit Bees, Earth Leviathan, Hygrodere et Ghost Girl.
+
+* '''Boombox''' – 60 :  Génère du son en continu pour attirer certains types de monstres. Pratique pour localiser un collègue qui la transporte.
+
+* '''TZP Inhalant''' – 120 :  Permet de sprinter deux fois plus longtemps sans s’essouffler. L’usage excessif peut déformer la voix et causer des problèmes de santé (overdose).
+
+* '''Zap Gun''' – 400 :  Taser avec munitions limitées. Efficace contre les tourelles, mais pas contre la majorité des monstres.
+
+* '''Jetpack''' – 700 :  Permet de voler pour faciliter les déplacements entre le vaisseau et les entrepôts. Risque de surchauffe pouvant provoquer l’explosion de l’appareil.
+
+* '''Extension Ladder''' – 60 :  Échelle dépliable pour atteindre facilement les hauteurs. Doit être manipulée avec précaution pour éviter de blesser les collègues.
+
+* '''Radar Booster''' – 50 :  Dispositif à placer dans les bâtiments pour détecter les menaces environnantes. Principalement utile pour l’éclaireur resté dans le vaisseau.
+
+
+== Améliorations du vaisseau ==
+
+* '''Loud Horn''' – 150 :  Produit un énorme son capable de faire fuir les monstres sensibles. Elle peut également aider l'employé resté au vaisseau à donner la position du vaisseau au reste du groupe, par temps de brouillard par exemple.
+
+* '''Teleporter''' – 375 :  Le téléporteur sert à faire revenir les joueurs dans le vaisseau. L'employé resté en arrière peut donc faire revenir ses collègues en pressant le bouton rouge juste à côté du terminal.
+
+* '''Téléporteur inversé''' – 425 :  Celui-ci téléporte les joueurs directement dans les bâtiments, mais à une position complètement aléatoire. En pressant le bouton jaune, vous ferez voyager un employé du vaisseau, mais il n'est pas exclu qu'il fasse une mauvaise rencontre dès son arrivée. À utiliser à vos risques et périls donc.
+
+
