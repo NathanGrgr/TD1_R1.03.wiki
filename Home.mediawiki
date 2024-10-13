@@ -7,3 +7,5 @@ Tous les monstres avec leurs spécifités :
 
 Objets achetables :
 [[Objets]]
+
+Lore : [[La Compagnie]]
